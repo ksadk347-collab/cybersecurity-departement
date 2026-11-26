@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Cybersecurity Department</title>
+  <meta name="description" content="Contact the University Cybersecurity Department.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="images/logo.svg" alt="" width="40" height="40">
+        <span class="brand__name">Cybersecurity Department
+          <span class="brand__tag">Secure the Digital Future</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="programs.html">Programs</a></li>
+          <li><a class="nav__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <h1 id="contact-title">Contact the department</h1>
+        <p class="lead">Questions about admissions, programs or research? Send us a message and we will reply as soon as we can.</p>
+
+        <div class="contact-layout">
+          <section class="contact-layout__form" aria-labelledby="form-title">
+            <h2 id="form-title">Send a message</h2>
+            <form class="form" action="contact.html" method="get">
+              <div class="form__field">
+                <label class="form__label" for="full-name">Full name</label>
+                <input class="form__control" type="text" id="full-name" name="full-name" autocomplete="name" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="email">Email address</label>
+                <input class="form__control" type="email" id="email" name="email" autocomplete="email" aria-describedby="email-hint" required>
+                <span class="form__hint" id="email-hint">We only use this address to reply to you.</span>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="subject">Subject</label>
+                <input class="form__control" type="text" id="subject" name="subject" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="message">Message</label>
+                <textarea class="form__control form__control--area" id="message" name="message" rows="6" required></textarea>
+              </div>
+              <div>
+                <button class="btn" type="submit">Send message</button>
+              </div>
+            </form>
+          </section>
+
+          <aside class="contact-layout__info" aria-labelledby="info-title">
+            <h2 id="info-title">Department details</h2>
+            <p class="text-muted">All details below are sample information for this academic project.</p>
+            <dl class="info-list">
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:cyber.dept@example.edu">cyber.dept@example.edu</a></dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd>+00 000 000 0000</dd>
+              </div>
+              <div>
+                <dt>Address</dt>
+                <dd>Cybersecurity Department, Building C, Sample University Campus, Sample City</dd>
+              </div>
+              <div>
+                <dt>Office hours</dt>
+                <dd>Sunday to Thursday, 09:00 – 15:00</dd>
+              </div>
+            </dl>
+          </aside>
+
+          <section class="contact-layout__map" aria-labelledby="map-title">
+            <h2 id="map-title">Find us</h2>
+            <p class="text-muted">The map shows a sample location. Update the embed to your campus before submission.</p>
+            <div class="map">
+              <iframe class="map__frame"
+                      src="https://www.openstreetmap.org/export/embed.html?bbox=31.20%2C30.02%2C31.28%2C30.07&amp;layer=mapnik"
+                      title="Map showing the sample location of the Cybersecurity Department"
+                      loading="lazy"></iframe>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <h2 class="site-footer__title">Cybersecurity Department</h2>
+        <p class="text-muted">Education, research and awareness for a secure digital future.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h2 class="site-footer__title">Pages</h2>
+        <ul class="site-footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="site-footer__title">Contact (sample)</h2>
+        <p class="text-muted">cyber.dept@example.edu<br>+00 000 000 0000</p>
+      </div>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>© 2026 University Cybersecurity Department. Academic project with sample content.</p>
+    </div>
+  </footer>
+</body>
+</html>
